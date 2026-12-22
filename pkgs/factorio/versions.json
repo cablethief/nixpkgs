@@ -14,14 +14,14 @@
       },
       "stable": {
         "candidateHashFilenames": [
-          "factorio_linux_2.1.25.tar.xz"
+          "factorio_linux_2.1.28.tar.xz"
         ],
-        "name": "factorio_alpha_x64-2.1.25.tar.xz",
+        "name": "factorio_alpha_x64-2.1.28.tar.xz",
         "needsAuth": true,
-        "sha256": "09d57c7b59c4d02b537e5ab5d50e68baa6c7bfb74f31bde99179da7b40b1ba27",
+        "sha256": "af1a1de1d30d57e00a11f3335b0c5f3b7a0c6f8c7b2230e81b954e3edb603915",
         "tarDirectory": "x64",
-        "url": "https://factorio.com/get-download/2.1.25/alpha/linux64",
-        "version": "2.1.25"
+        "url": "https://factorio.com/get-download/2.1.28/alpha/linux64",
+        "version": "2.1.28"
       }
     },
     "demo": {
@@ -62,14 +62,14 @@
       },
       "stable": {
         "candidateHashFilenames": [
-          "factorio-space-age_linux_2.1.25.tar.xz"
+          "factorio-space-age_linux_2.1.28.tar.xz"
         ],
-        "name": "factorio_expansion_x64-2.1.25.tar.xz",
+        "name": "factorio_expansion_x64-2.1.28.tar.xz",
         "needsAuth": true,
-        "sha256": "63993da262512778302d60a0ef336e79e257be55198bdc132b6d39f8097a7190",
+        "sha256": "ac5e302a5ecd1c6933e4bfd861a7bb4c2539c0599cb717824da282f92937e528",
         "tarDirectory": "x64",
-        "url": "https://factorio.com/get-download/2.1.25/expansion/linux64",
-        "version": "2.1.25"
+        "url": "https://factorio.com/get-download/2.1.28/expansion/linux64",
+        "version": "2.1.28"
       }
     },
     "headless": {
@@ -87,15 +87,15 @@
       },
       "stable": {
         "candidateHashFilenames": [
-          "factorio-headless_linux_2.1.25.tar.xz",
-          "factorio_headless_x64_2.1.25.tar.xz"
+          "factorio-headless_linux_2.1.28.tar.xz",
+          "factorio_headless_x64_2.1.28.tar.xz"
         ],
-        "name": "factorio_headless_x64-2.1.25.tar.xz",
+        "name": "factorio_headless_x64-2.1.28.tar.xz",
         "needsAuth": false,
-        "sha256": "78da2f5aa99e9e0af7586d6bf82c04aae91165d53036720dabb26e855688f3ae",
+        "sha256": "5f207455970c4cfb9eee40c258c08122c7544a2b1f2bcf9d02bb94d901c33cbb",
         "tarDirectory": "x64",
-        "url": "https://factorio.com/get-download/2.1.25/headless/linux64",
-        "version": "2.1.25"
+        "url": "https://factorio.com/get-download/2.1.28/headless/linux64",
+        "version": "2.1.28"
       }
     }
   }
